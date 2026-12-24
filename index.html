@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solless solar system</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, with Mercury, Luna and Planet X on the way.">
+<meta name="theme-color" content="#04050b">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<!-- The planets are drawn here once and used in several places below. -->
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <defs>
+    <radialGradient id="mg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#e9dccb"/><stop offset=".45" stop-color="#9c8a7a"/><stop offset="1" stop-color="#2b2426"/></radialGradient>
+    <radialGradient id="lg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#bcc6d8"/><stop offset="1" stop-color="#39425a"/></radialGradient>
+    <radialGradient id="xg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ff7a70"/><stop offset=".45" stop-color="#b3202f"/><stop offset="1" stop-color="#2c0610"/></radialGradient>
+    <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#f6f7fa"/><stop offset=".5" stop-color="#8f96a3"/><stop offset="1" stop-color="#e3e6ec"/></linearGradient>
+    <clipPath id="ball"><circle cx="100" cy="100" r="70"/></clipPath>
+  </defs>
+  <symbol id="p-mercury" viewBox="22 22 156 156">
+    <circle cx="100" cy="100" r="70" fill="url(#mg)"/>
+    <g clip-path="url(#ball)">
+      <g fill="#4a3d3a" fill-opacity=".5"><circle cx="78" cy="72" r="13"/><circle cx="122" cy="96" r="18"/><circle cx="72" cy="122" r="9"/><circle cx="104" cy="142" r="12"/><circle cx="112" cy="54" r="7"/><circle cx="52" cy="96" r="6"/><circle cx="146" cy="130" r="9"/></g>
+      <g fill="none" stroke="#fff3df" stroke-opacity=".45" stroke-width="2"><path d="M88 82a13 13 0 0 0 3-13M135 110a18 18 0 0 0 5-15M80 128a9 9 0 0 0 1-8M113 151a12 12 0 0 0 3-11"/></g>
+      <path d="M170 60C176 130 130 172 66 168L120 190L190 150Z" fill="#120c12" fill-opacity=".5"/>
+    </g>
+  </symbol>
+  <symbol id="p-luna" viewBox="22 22 156 156">
+    <circle cx="100" cy="100" r="70" fill="url(#lg)"/>
+    <g clip-path="url(#ball)">
+      <g fill="#7583a0" fill-opacity=".5"><path d="M58 76c10-20 38-24 46-10s-6 20-14 26-8 18-20 16-20-16-12-32Z"/><path d="M112 98c12-8 30-2 30 10s-14 18-24 14-18-16-6-24Z"/><circle cx="80" cy="134" r="10"/><circle cx="122" cy="58" r="6"/></g>
+      <path d="M126 24A84 84 0 0 1 112 176L190 190L190 20Z" fill="#070a18" fill-opacity=".72"/>
+    </g>
+  </symbol>
+  <symbol id="p-x" viewBox="0 22 200 156">
+    <path d="M36 122C-10 148 0 162 50 146 110 128 190 82 194 62 196 50 176 54 160 62" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+    <circle cx="100" cy="100" r="66" fill="url(#xg)"/>
+    <g clip-path="url(#ball)" stroke="#ffc9c0" stroke-opacity=".4" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M100 62L138 124H62Z" fill="#ff8e80" fill-opacity=".22"/>
+      <path d="M100 62L62 124 40 72ZM100 62L138 124 160 72Z" fill="#000" fill-opacity=".12"/>
+      <path d="M62 124H138L100 166Z" fill="#000" fill-opacity=".28"/>
+      <path d="M100 62V34M40 72L34 100M160 72l8 40M62 124l-24 16M138 124l24 16" fill="none"/>
+    </g>
+    <path d="M36 122C-10 148 0 162 50 146 110 128 190 82 194 62" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header>
+  <a class="brand" href="#top">Solless</a>
+  <nav aria-label="Apps">
+    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#luna">Luna</a><a href="#planet-x">Planet X</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Our solar system of apps</h1>
+    <p>Choose the sun or a planet to see what it does.</p>
+    <div id="system">
+      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i>
+      <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
+      <a class="planet" href="#mercury"><svg aria-hidden="true"><use href="#p-mercury"/></svg><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
+      <a class="planet" href="#luna"><svg aria-hidden="true"><use href="#p-luna"/></svg><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
+      <a class="planet x" href="#planet-x"><svg aria-hidden="true"><use href="#p-x"/></svg><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
+    </div>
+  </section>
+
+  <section class="app sol" id="sol-light">
+    <div class="wrap">
+      <div class="text">
+        <h2>Sol Light</h2>
+        <p class="lead">A private group chat you run yourself, for the people you choose.</p>
+        <p>One small server program on a computer at home holds everything. Your chat sits next to your own films, music, comics and books, so you can watch, listen and read together. No company accounts, no ads and no tracking.</p>
+        <p class="buttons"><a class="button" href="https://github.com/AuroraDizon/SolLight/releases">Download Sol Light</a><a class="button quiet" href="https://github.com/AuroraDizon/SolLight">See it on GitHub</a></p>
+        <p class="fine">Free and open source. Public beta for Windows, Linux and Android, or any web browser.</p>
+      </div>
+      <img class="big" src="img/sol-light.webp" width="880" height="880" alt="The Sol Light logo: a burnt gold sun and earth cross with a starry night behind it">
+    </div>
+    <div class="wrap three">
+      <div><h3>Talk</h3><p>Rooms with chat, reactions and GIFs. Voice channels, video calls and screen sharing. A forum, a shared notebook and a whiteboard.</p></div>
+      <div><h3>Share</h3><p>Watch films in sync, listen from one queue, and read comics and ebooks. Have a book read aloud to you.</p></div>
+      <div><h3>Keep it yours</h3><p>Sol Light Locked is end-to-end encrypted. The other edition is easier to reach from anywhere, but its server can read the rooms.</p></div>
+    </div>
+    <p class="wrap links"><a href="https://github.com/AuroraDizon/SolLight/blob/main/docs/GUIDE.md">Setup guide</a><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/AuroraDizon/SolLight/issues">Report a problem</a></p>
+  </section>
+
+  <section class="app mercury" id="mercury">
+    <div class="wrap">
+      <div class="text">
+        <h2>Mercury</h2>
+        <p class="soon">Coming soon for Windows</p>
+        <p class="lead">The messenger between your PC and your server.</p>
+        <p>A beautiful SSH terminal and a split-screen file manager in one app. Type commands on one side and move files on the other, or pop either half out into its own window. Pick your own colors, and turn the stars on or off.</p>
+      </div>
+      <figure>
+        <div class="panes" role="img" aria-label="Sketch of Mercury: a terminal on the left and a list of files on the right">
+          <pre><i>stargazer@server</i> ~ $ ls
+films  music  notes
+<i>stargazer@server</i> ~ $ uptime -p
+up 3 weeks, 2 days
+<i>stargazer@server</i> ~ $ <u> </u></pre>
+          <ul><li class="d">films</li><li class="d">music</li><li class="d on">notes</li><li>orbit-map.png</li><li>star-chart.pdf</li><li>to-do.txt</li></ul>
+        </div>
+        <figcaption>A sketch of the idea. Mercury is still being built.</figcaption>
+      </figure>
+      <svg class="globe" aria-hidden="true"><use href="#p-mercury"/></svg>
+    </div>
+  </section>
+
+  <section class="app luna" id="luna">
+    <div class="wrap">
+      <div class="text">
+        <h2>Luna</h2>
+        <p class="soon">Coming soon for Windows</p>
+        <p class="lead">A night-sky clock for your desktop, with your reading underneath.</p>
+        <p>Make it any size and leave it in a corner of your screen. Below the time, Luna shows headlines from the news feeds you choose, scrolling slowly by. Click one to open it in your browser.</p>
+      </div>
+      <figure>
+        <div class="clock"><div id="time" role="img" aria-label="A digital clock"></div><div id="date"></div></div>
+        <figcaption>This one is telling your time right now.</figcaption>
+      </figure>
+      <svg class="globe" aria-hidden="true"><use href="#p-luna"/></svg>
+    </div>
+  </section>
+
+  <section class="app px" id="planet-x">
+    <div class="wrap">
+      <div class="text">
+        <h2>Planet X</h2>
+        <p class="soon">Coming soon for Windows, Linux and Android</p>
+        <p class="lead">A game table for Dungeon Masters and their players, wherever they live.</p>
+        <p>Character sheets, 3D dice, maps, a whiteboard, music and video calls in one place. One computer hosts the game, and everyone else joins with a link.</p>
+      </div>
+      <figure>
+        <button id="die" type="button" aria-label="Roll a twenty-sided die">
+          <svg viewBox="0 0 200 220" aria-hidden="true"><g stroke="#ffd4cc" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M100 8L190 60V160L100 212 10 160V60Z" fill="#8d1826"/>
+            <path d="M100 8L46 146 10 60Z" fill="#c93643"/><path d="M100 8L154 146 190 60Z" fill="#9c1d2b"/>
+            <path d="M100 8L154 146H46Z" fill="#d94550"/><path d="M46 146H154L100 212Z" fill="#6d101d"/>
+            <path d="M10 60L46 146 10 160ZM190 60L154 146 190 160Z" fill="#7c1421"/></g>
+            <text id="face" x="100" y="122" text-anchor="middle">20</text></svg>
+        </button>
+        <figcaption id="rolled" aria-live="polite">Press the die to roll it.</figcaption>
+      </figure>
+      <svg class="globe" aria-hidden="true"><use href="#p-x"/></svg>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Made by Solless.</b> <a href="https://discord.gg/v7X4qz9tAx">Say hello on Discord</a></p>
+    <p class="fine">This page has no cookies and no tracking. Planet X is not affiliated with or endorsed by Wizards of the Coast.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
