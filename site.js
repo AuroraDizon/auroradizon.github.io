@@ -11,7 +11,7 @@ const $ = s => document.querySelector(s);
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
     const rx = wide ? [.19, .31, .43].map(f => f * W) : [.265, .34, .405].map(f => f * W);
-    const ry = wide ? [.27, .35, .425].map(f => f * H) : [.25, .335, .42].map(f => f * H);
+    const ry = wide ? [.305, .365, .425].map(f => f * H) : [.265, .345, .42].map(f => f * H);
     const px = wide ? [50, 68, 92] : [34, 44, 56];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });

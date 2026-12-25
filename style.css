@@ -33,7 +33,9 @@ nav a:hover{color:var(--gold)}
 .sun img{transition:scale .25s;display:block;width:100%;height:auto}
 .planet{width:100px;margin-left:-50px;display:grid;justify-items:center;z-index:6}
 .planet svg{width:var(--s);height:var(--s);transition:scale .25s;overflow:visible}
-.planet.winged svg{width:calc(var(--s)*1.64)}
+/* Mercury is drawn as its symbol; the margin keeps the ball itself on the orbit */
+.planet.symbol svg{width:calc(var(--s)*.84);height:calc(var(--s)*1.6);margin-top:calc(var(--s)*-.23)}
+.planet.symbol .tip{bottom:calc(100% + 26px)}
 .planet.x svg{width:calc(var(--s)*1.28)}
 .planet b{font:20px/1.2 Fell,Georgia,serif;text-shadow:0 0 6px var(--night),0 0 2px var(--night)}
 .planet:hover svg,.sun:hover img{scale:1.1}
