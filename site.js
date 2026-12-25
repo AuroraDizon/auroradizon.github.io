@@ -72,14 +72,26 @@ const $ = s => document.querySelector(s);
     const dir = R() < .7 ? 1 : -1, sp = 5 + R() * 7;
     return {x: dir > 0 ? R() * W * .7 : W * (.3 + R() * .7), y: R() * H * .35 - 20, vx: dir * sp * (.55 + R() * .3), vy: sp * (.6 + R() * .3), life: 1, len: 10 + R() * 16, w: .8 + R() * 1.4};
   }
+  // a light that is strongest in the middle and fades away to nothing, with no edge
+  const glows = {};
+  function glow(x, y, r, col, a){
+    let b = glows[col];
+    if (!b) {
+      b = glows[col] = document.createElement("canvas"); b.width = b.height = 128;
+      const k = b.getContext("2d"), q = k.createRadialGradient(64, 64, 0, 64, 64, 64);
+      for (let i = 0; i <= 20; i++) { const d = i / 20; q.addColorStop(d, `rgba(${col},${(1 - d) ** 2 * Math.exp(-4 * d)})`); }
+      k.fillStyle = q; k.fillRect(0, 0, 128, 128);
+    }
+    g.globalAlpha = a; g.drawImage(b, x - r, y - r, r * 2, r * 2); g.globalAlpha = 1;
+  }
   function dot(x, y, r, col, a){ g.fillStyle = `rgba(${col},${a})`; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.fill(); }
   function draw(t){
     const dt = last ? Math.min(100, t - last) / 16.67 : 1; last = t;
     g.clearRect(0, 0, W, H); g.drawImage(band, 0, 0);
     for (const s of stars) {
       const a = still ? .75 : .65 + .35 * Math.sin(s.p + t / 1000 * s.s);
-      dot(s.x, s.y, s.r, s.c, a);
-      if (s.r > 1.4) dot(s.x, s.y, s.r * 5, s.c, a * .1);
+      dot(s.x, s.y, Math.min(s.r, .7 + s.r * .2), s.c, a);
+      if (s.r > 1) glow(s.x, s.y, s.r * 6, s.c, a * Math.min(.75, s.r * .32));
     }
     if (still) return;
     if (falls.length < 4 && R() < .018 * dt) falls.push(fall());
@@ -87,7 +99,7 @@ const $ = s => document.querySelector(s);
       const x = f.x - f.vx * f.len, y = f.y - f.vy * f.len, q = g.createLinearGradient(f.x, f.y, x, y);
       q.addColorStop(0, `rgba(255,248,230,${f.life})`); q.addColorStop(.25, `rgba(230,200,140,${f.life * .5})`); q.addColorStop(1, "rgba(200,170,120,0)");
       g.strokeStyle = q; g.lineWidth = f.w; g.lineCap = "round"; g.beginPath(); g.moveTo(f.x, f.y); g.lineTo(x, y); g.stroke();
-      dot(f.x, f.y, f.w * 1.1, "255,250,240", f.life * .9); dot(f.x, f.y, f.w * 6, "255,230,180", f.life * .18);
+      dot(f.x, f.y, f.w * .7, "255,250,240", f.life * .9); glow(f.x, f.y, f.w * 8, "255,230,180", f.life * .8);
       f.x += f.vx * dt; f.y += f.vy * dt; f.life -= .011 * dt;
     }
     falls = falls.filter(f => f.life > 0);

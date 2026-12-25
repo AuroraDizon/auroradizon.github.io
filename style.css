@@ -28,7 +28,9 @@ nav a:hover{color:var(--gold)}
 #system{position:relative;width:min(1200px,100%);height:clamp(430px,100vh - 210px,640px);margin:auto}
 .orbit{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px solid #c9d0e045;border-radius:50%}
 .sun,.planet{position:absolute;left:50%;top:50%;text-decoration:none}
-.sun{width:clamp(86px,15vw,168px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70,0 0 130px 50px #b8691c40}
+.sun{width:clamp(86px,15vw,168px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
+/* the wide, faint part of the sun's glow */
+.sun::before{content:"";position:absolute;z-index:-1;inset:-180px;pointer-events:none;background:radial-gradient(closest-side,rgb(184 105 28/0.222) calc(100% - 234px),rgb(184 105 28/0.208) calc(100% - 208px),rgb(184 105 28/0.185) calc(100% - 182px),rgb(184 105 28/0.154) calc(100% - 156px),rgb(184 105 28/0.117) calc(100% - 130px),rgb(184 105 28/0.081) calc(100% - 104px),rgb(184 105 28/0.050) calc(100% - 78px),rgb(184 105 28/0.027) calc(100% - 52px),rgb(184 105 28/0.013) calc(100% - 26px),rgb(184 105 28/0.000) calc(100% - 0px))}
 .sun img{transition:scale .25s;display:block;width:100%;height:auto}
 .planet{width:100px;margin-left:-50px;display:grid;justify-items:center;z-index:6}
 /* Mercury is drawn as its symbol; the margin keeps the ball itself on the orbit */
