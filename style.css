@@ -67,10 +67,15 @@ nav a:hover{color:var(--gold)}
 .mercury .shots img{border-color:#e6c7a255}
 .luna .shots img{border-color:#c3d2f255}
 .luna .shots figure{align-content:start}
-.luna .shots .long{grid-row:span 2}
-.luna .shots .long~figure:nth-child(n+5):not(.full) img:not(.works){aspect-ratio:1.571;object-fit:cover;object-position:top}
+.luna h3{color:var(--accent)}
+.app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
+.sky h3{font-size:clamp(30px,4vw,42px)}
+.sky p{max-width:60ch;margin:12px auto 0}
+.app>.live{margin-top:32px}
+.luna .shots:not(.live) figure:not(.full) img:not(.works){aspect-ratio:1.571;object-fit:cover;object-position:top}
+.luna .shots:not(.live) figure.whole img:not(.works){object-fit:contain;object-position:center;background:#08070f}
 .luna .shots .works{width:min(100%,320px);margin-inline:auto}
-.luna .shots figure:nth-last-child(-n+2){align-content:center}
+.luna .shots:not(.live) figure:nth-last-child(-n+2){align-content:center}
 .px .shots img{border-color:#ff9d9255}
 .px .shots .tall img{aspect-ratio:1.44;object-fit:cover;object-position:top}
 .app>.roll{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:56px}
