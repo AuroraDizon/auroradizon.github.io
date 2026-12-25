@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Solless solar system</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, and Mercury, a starry SSH terminal and file manager, and Planet X, a game table for Dungeons &amp; Dragons. Luna is on the way.">
+<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, Mercury, a starry SSH terminal and file manager, Luna, a starry desktop clock, and Planet X, a game table for Dungeons &amp; Dragons.">
 <meta name="theme-color" content="#04050b">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="style.css">
@@ -15,18 +15,10 @@
 <!-- The planets are drawn here once and used in several places below. -->
 <svg width="0" height="0" class="defs" aria-hidden="true">
   <defs>
-    <radialGradient id="lg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#bcc6d8"/><stop offset="1" stop-color="#39425a"/></radialGradient>
     <radialGradient id="xg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ff7a70"/><stop offset=".45" stop-color="#b3202f"/><stop offset="1" stop-color="#2c0610"/></radialGradient>
     <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#f6f7fa"/><stop offset=".5" stop-color="#8f96a3"/><stop offset="1" stop-color="#e3e6ec"/></linearGradient>
     <clipPath id="ball"><circle cx="100" cy="100" r="70"/></clipPath>
   </defs>
-  <symbol id="p-luna" viewBox="22 22 156 156">
-    <circle cx="100" cy="100" r="70" fill="url(#lg)"/>
-    <g clip-path="url(#ball)">
-      <g fill="#7583a0" fill-opacity=".5"><path d="M58 76c10-20 38-24 46-10s-6 20-14 26-8 18-20 16-20-16-12-32Z"/><path d="M112 98c12-8 30-2 30 10s-14 18-24 14-18-16-6-24Z"/><circle cx="80" cy="134" r="10"/><circle cx="122" cy="58" r="6"/></g>
-      <path d="M126 24A84 84 0 0 1 112 176L190 190L190 20Z" fill="#070a18" fill-opacity=".72"/>
-    </g>
-  </symbol>
   <symbol id="p-x" viewBox="0 22 200 156">
     <path d="M36 122C-10 148 0 162 50 146 110 128 190 82 194 62 196 50 176 54 160 62" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round" opacity=".55"/>
     <circle cx="100" cy="100" r="66" fill="url(#xg)"/>
@@ -55,7 +47,7 @@
       <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i>
       <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
       <a class="planet symbol" href="#mercury"><img src="img/mercury-planet.webp" width="210" height="400" alt=""><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
-      <a class="planet" href="#luna"><svg aria-hidden="true"><use href="#p-luna"/></svg><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
+      <a class="planet" href="#luna"><img src="img/luna-planet.webp" width="200" height="200" alt=""><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
       <a class="planet x" href="#planet-x"><svg aria-hidden="true"><use href="#p-x"/></svg><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
     </div>
   </section>
@@ -112,16 +104,30 @@
     <div class="wrap">
       <div class="text">
         <h2>Luna</h2>
-        <p class="soon">Coming soon for Windows</p>
-        <p class="lead">A night-sky clock for your desktop, with your reading underneath.</p>
-        <p>Make it any size and leave it in a corner of your screen. Below the time, Luna shows headlines from the news feeds you choose, scrolling slowly by. Click one to open it in your browser.</p>
+        <p class="lead">A starry clock for your Windows desktop, with your news below it.</p>
+        <p>Pick one of twenty clock faces, make the window any size you like, and let headlines from the news feeds you choose drift past. Or switch the news off and keep the clock. Or the other way round.</p>
+        <p class="buttons"><a class="button" href="https://github.com/AuroraDizon/Luna/releases/latest">Download Luna</a><a class="button quiet" href="https://github.com/AuroraDizon/Luna">See it on GitHub</a></p>
+        <p class="fine">Free and open source. Public beta for 64-bit Windows 10 and 11.</p>
       </div>
+      <img class="big" src="img/luna.webp" width="880" height="880" alt="The Luna logo: a clock with a solar eclipse for its face, in a silver ring">
+    </div>
+    <div class="wrap shots">
+      <figure class="full"><img src="img/luna-clock-1600.webp" srcset="img/luna-clock-800.webp 800w, img/luna-clock-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="1013" loading="lazy" alt="A clock in a wreath of purple roses under the stars, with headlines passing below"><figcaption>A wreath of roses, with the news passing by</figcaption></figure>
+      <figure class="long"><img src="img/luna-faces-1600.webp" srcset="img/luna-faces-800.webp 800w, img/luna-faces-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="2169" loading="lazy" alt="All twenty clock faces, among them roses, a forest, clockwork, a cathedral window, a tarot card, the zodiac and an eclipse"><figcaption>Twenty faces, from tarot to tonight&#39;s moon</figcaption></figure>
+      <figure><img src="img/luna-skies-1600.webp" srcset="img/luna-skies-800.webp 800w, img/luna-skies-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1088" loading="lazy" alt="The same clock in all fifteen skies"><figcaption>Fifteen skies, or your own colors</figcaption></figure>
+      <figure><img src="img/luna-rose-colors-1600.webp" srcset="img/luna-rose-colors-800.webp 800w, img/luna-rose-colors-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="893" loading="lazy" alt="Rose wreaths in eight colors"><figcaption>Roses in any color you like</figcaption></figure>
+      <figure><img src="img/luna-column-1600.webp" srcset="img/luna-column-800.webp 800w, img/luna-column-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1018" loading="lazy" alt="The forest clock with a column of headlines beside it"><figcaption>News in a column, or as a ribbon</figcaption></figure>
+      <figure><img src="img/luna-parchment-1600.webp" srcset="img/luna-parchment-800.webp 800w, img/luna-parchment-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1018" loading="lazy" alt="A clock drawn as an old map, on worn parchment"><figcaption>An old map that tells the time</figcaption></figure>
+      <figure><img src="img/luna-settings-1600.webp" srcset="img/luna-settings-800.webp 800w, img/luna-settings-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1161" loading="lazy" alt="The settings, with the faces to choose from"><figcaption>Settings slide in from the side</figcaption></figure>
+      <figure><img src="img/luna-numerals-only-1600.webp" srcset="img/luna-numerals-only-800.webp 800w, img/luna-numerals-only-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1018" loading="lazy" alt="Large pink numerals"><figcaption>Just the time, in big numerals</figcaption></figure>
+      <figure class="full"><img src="img/luna-numerals-1600.webp" srcset="img/luna-numerals-800.webp 800w, img/luna-numerals-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="600" loading="lazy" alt="The time in every kind of numeral"><figcaption>Fourteen kinds of numerals</figcaption></figure>
+      <figure><picture><source srcset="img/luna-clockwork-still.webp" media="(prefers-reduced-motion: reduce)"><img class="works" src="img/luna-clockwork.webp" width="400" height="435" loading="lazy" alt="A gold pocket watch with its gears turning"></picture><figcaption>The clockwork really runs</figcaption></figure>
       <figure>
         <div class="clock"><div id="time" role="img" aria-label="A digital clock"></div><div id="date"></div></div>
-        <figcaption>This one is telling your time right now.</figcaption>
+        <figcaption>This one is telling your time right now</figcaption>
       </figure>
-      <svg class="globe" aria-hidden="true"><use href="#p-luna"/></svg>
     </div>
+    <p class="wrap links"><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/AuroraDizon/Luna/issues">Report a problem</a></p>
   </section>
 
   <section class="app px" id="planet-x">
