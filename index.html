@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Solless solar system</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, and Mercury, a starry SSH terminal and file manager. Luna and Planet X are on the way.">
+<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, and Mercury, a starry SSH terminal and file manager, and Planet X, a game table for Dungeons &amp; Dragons. Luna is on the way.">
 <meta name="theme-color" content="#04050b">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="style.css">
@@ -139,11 +139,25 @@
     <div class="wrap">
       <div class="text">
         <h2>Planet X</h2>
-        <p class="soon">Coming soon for Windows, Linux and Android</p>
-        <p class="lead">A game table for Dungeon Masters and their players, wherever they live.</p>
-        <p>Character sheets, 3D dice, maps, a whiteboard, music and video calls in one place. One computer hosts the game, and everyone else joins with a link.</p>
+        <p class="lead">A game table for Dungeons &amp; Dragons that lives on your own computer.</p>
+        <p>Character sheets, 3D dice, a map maker, monsters, music and video calls, for a Dungeon Master and players who live far apart. One person hosts the game, and everyone else joins with a link.</p>
+        <p class="buttons"><a class="button" href="https://github.com/AuroraDizon/planetx/releases/latest">Download Planet X</a><a class="button quiet" href="https://github.com/AuroraDizon/planetx">See it on GitHub</a></p>
+        <p class="fine">Free public beta for Windows, Linux and Android. Players can also just open a link in any browser. Not made or endorsed by Wizards of the Coast.</p>
       </div>
-      <figure>
+      <img class="big" src="img/planet-x.svg" width="512" height="512" alt="The Planet X logo: a red planet shaped like a twenty-sided die, with a silver ring and an X">
+    </div>
+    <div class="wrap shots">
+      <figure class="full"><img src="img/planet-x-table-1600.webp" srcset="img/planet-x-table-800.webp 800w, img/planet-x-table-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="1003" loading="lazy" alt="Four heroes on a bridge of floating stones, with the turn order above, the chat beside it and a big red die that landed on 17"><figcaption>The whole table in one window</figcaption></figure>
+      <figure><img src="img/planet-x-sheet-1600.webp" srcset="img/planet-x-sheet-800.webp 800w, img/planet-x-sheet-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="A wizard&#39;s character sheet"><figcaption>Character sheets where you click a number to roll it</figcaption></figure>
+      <figure><img src="img/planet-x-abilities-1600.webp" srcset="img/planet-x-abilities-800.webp 800w, img/planet-x-abilities-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="Ability cards with pictures and buttons"><figcaption>Ability cards, with a song if you like</figcaption></figure>
+      <figure><img src="img/planet-x-maps-1600.webp" srcset="img/planet-x-maps-800.webp 800w, img/planet-x-maps-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="A broken moon drawn in the map maker"><figcaption>Continents, islands and dungeons, drawn with a brush</figcaption></figure>
+      <figure><img src="img/planet-x-story-1600.webp" srcset="img/planet-x-story-800.webp 800w, img/planet-x-story-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="A chapter of the story, with a cracked moon at the top"><figcaption>The story so far, chapter by chapter</figcaption></figure>
+      <figure><img src="img/planet-x-dice-1600.webp" srcset="img/planet-x-dice-800.webp 800w, img/planet-x-dice-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="Eight red dice for a fireball, 27 in all"><figcaption>Everyone sees the same roll land</figcaption></figure>
+      <figure><img src="img/planet-x-second-form-1600.webp" srcset="img/planet-x-second-form-800.webp 800w, img/planet-x-second-form-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="A hero&#39;s second sheet, with her other form&#39;s scores and attacks"><figcaption>One character, two forms</figcaption></figure>
+      <figure class="tall"><img src="img/planet-x-dm-screen-1600.webp" srcset="img/planet-x-dm-screen-800.webp 800w, img/planet-x-dm-screen-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1200" loading="lazy" alt="The Dungeon Master&#39;s screen, with the party, the encounter and a stat block"><figcaption>The DM Screen, which players never see</figcaption></figure>
+      <figure class="tall"><img src="img/planet-x-phone-1600.webp" srcset="img/planet-x-phone-800.webp 800w, img/planet-x-phone-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1110" loading="lazy" alt="A character sheet, ability cards and the story on a phone"><figcaption>On your phone too</figcaption></figure>
+    </div>
+    <figure class="wrap roll">
         <button id="die" type="button" aria-label="Roll a twenty-sided die">
           <svg viewBox="0 0 200 220" aria-hidden="true"><g stroke="#ffd4cc" stroke-width="2.5" stroke-linejoin="round">
             <path d="M100 8L190 60V160L100 212 10 160V60Z" fill="#8d1826"/>
@@ -153,16 +167,15 @@
             <text id="face" x="100" y="122" text-anchor="middle">20</text></svg>
         </button>
         <figcaption id="rolled" aria-live="polite">Press the die to roll it.</figcaption>
-      </figure>
-      <svg class="globe" aria-hidden="true"><use href="#p-x"/></svg>
-    </div>
+    </figure>
+    <p class="wrap links"><a href="https://github.com/AuroraDizon/planetx/blob/main/docs/GUIDE.md">Setup guide</a><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/AuroraDizon/planetx/issues">Report a problem</a></p>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p><b>Made by Solless.</b> <a href="https://discord.gg/v7X4qz9tAx">Say hello on Discord</a></p>
-    <p class="fine">This page has no cookies and no tracking. Planet X is not affiliated with or endorsed by Wizards of the Coast.</p>
+    <p class="fine">This page has no cookies and no tracking.</p>
   </div>
 </footer>
 <script src="site.js"></script>
