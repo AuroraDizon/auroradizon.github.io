@@ -15,25 +15,11 @@
 <!-- The planets are drawn here once and used in several places below. -->
 <svg width="0" height="0" class="defs" aria-hidden="true">
   <defs>
-    <radialGradient id="mg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#e9dccb"/><stop offset=".45" stop-color="#9c8a7a"/><stop offset="1" stop-color="#2b2426"/></radialGradient>
     <radialGradient id="lg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#bcc6d8"/><stop offset="1" stop-color="#39425a"/></radialGradient>
     <radialGradient id="xg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ff7a70"/><stop offset=".45" stop-color="#b3202f"/><stop offset="1" stop-color="#2c0610"/></radialGradient>
-    <linearGradient id="wg" gradientUnits="userSpaceOnUse" x1="250" y1="120" x2="780" y2="900"><stop offset="0" stop-color="#ffe9ae"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#8f5a17"/></linearGradient>
     <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#f6f7fa"/><stop offset=".5" stop-color="#8f96a3"/><stop offset="1" stop-color="#e3e6ec"/></linearGradient>
     <clipPath id="ball"><circle cx="100" cy="100" r="70"/></clipPath>
   </defs>
-  <symbol id="p-mercury" viewBox="286 76 452 862">
-    <g transform="translate(283.4 241.4) scale(2.286)">
-    <circle cx="100" cy="100" r="70" fill="url(#mg)"/>
-    <g clip-path="url(#ball)">
-      <g fill="#4a3d3a" fill-opacity=".5"><circle cx="78" cy="72" r="13"/><circle cx="122" cy="96" r="18"/><circle cx="72" cy="122" r="9"/><circle cx="104" cy="142" r="12"/><circle cx="112" cy="54" r="7"/><circle cx="52" cy="96" r="6"/><circle cx="146" cy="130" r="9"/></g>
-      <g fill="none" stroke="#fff3df" stroke-opacity=".45" stroke-width="2"><path d="M88 82a13 13 0 0 0 3-13M135 110a18 18 0 0 0 5-15M80 128a9 9 0 0 0 1-8M113 151a12 12 0 0 0 3-11"/></g>
-      <path d="M170 60C176 130 130 172 66 168L120 190L190 150Z" fill="#120c12" fill-opacity=".5"/>
-    </g>
-    </g>
-    <path d="M322 470A190 190 0 1 1 702 470A190 190 0 1 1 322 470ZM512 660V930M347 800.4H677" fill="none" stroke="url(#wg)" stroke-width="64"/>
-    <path d="M312 84C316 302 428 312 512 312C596 312 708 302 712 84C656 204 584 228 512 228C440 228 368 204 312 84Z" fill="url(#wg)"/>
-  </symbol>
   <symbol id="p-luna" viewBox="22 22 156 156">
     <circle cx="100" cy="100" r="70" fill="url(#lg)"/>
     <g clip-path="url(#ball)">
@@ -68,7 +54,7 @@
     <div id="system">
       <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i>
       <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
-      <a class="planet symbol" href="#mercury"><svg aria-hidden="true"><use href="#p-mercury"/></svg><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
+      <a class="planet symbol" href="#mercury"><img src="img/mercury-planet.webp" width="210" height="400" alt=""><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
       <a class="planet" href="#luna"><svg aria-hidden="true"><use href="#p-luna"/></svg><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
       <a class="planet x" href="#planet-x"><svg aria-hidden="true"><use href="#p-x"/></svg><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
     </div>
