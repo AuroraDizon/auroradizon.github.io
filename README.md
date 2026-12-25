@@ -1,9 +1,18 @@
 # Our solar system of apps
 
-The website for the apps made by Solless: Sol Light, Mercury, Luna and Planet X.
-It's at https://auroradizon.github.io
+**Visit the website: https://auroradizon.github.io**
 
-It's a plain web page with nothing to build. `index.html` holds the words and the planet drawings,
-`style.css` the colors and layout, and `site.js` the moving sky, the clock and the die.
+It's the front door to the apps made by Solless.
+
+| [<img src="img/sol-light.webp" width="150" alt="Sol Light logo">](https://github.com/AuroraDizon/SolLight) | [<img src="img/mercury.webp" width="150" alt="Mercury logo">](https://github.com/AuroraDizon/Mercury) | [<img src="img/luna.webp" width="150" alt="Luna logo">](https://github.com/AuroraDizon/Luna) | [<img src="img/planet-x.webp" width="150" alt="Planet X logo">](https://github.com/AuroraDizon/planetx) |
+|:---:|:---:|:---:|:---:|
+| **[Sol Light](https://github.com/AuroraDizon/SolLight)** | **[Mercury](https://github.com/AuroraDizon/Mercury)** | **[Luna](https://github.com/AuroraDizon/Luna)** | **[Planet X](https://github.com/AuroraDizon/planetx)** |
+| Private group chat, films, music and books | SSH terminal and file system manager | Desktop clock with your news feeds | Game table for Dungeons & Dragons |
+
+## About this page's files
+
+It's a plain web page with nothing to build. `index.html` holds the words, `style.css` the colors and layout,
+`site.js` the moving sky, the clock and the die, and `img/` the logos and pictures.
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
+Planet X is not made or endorsed by Wizards of the Coast.

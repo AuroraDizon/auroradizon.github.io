@@ -12,26 +12,6 @@
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 
-<!-- The planets are drawn here once and used in several places below. -->
-<svg width="0" height="0" class="defs" aria-hidden="true">
-  <defs>
-    <radialGradient id="xg" cx=".3" cy=".28" r=".85"><stop offset="0" stop-color="#ff7a70"/><stop offset=".45" stop-color="#b3202f"/><stop offset="1" stop-color="#2c0610"/></radialGradient>
-    <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#f6f7fa"/><stop offset=".5" stop-color="#8f96a3"/><stop offset="1" stop-color="#e3e6ec"/></linearGradient>
-    <clipPath id="ball"><circle cx="100" cy="100" r="70"/></clipPath>
-  </defs>
-  <symbol id="p-x" viewBox="0 22 200 156">
-    <path d="M36 122C-10 148 0 162 50 146 110 128 190 82 194 62 196 50 176 54 160 62" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round" opacity=".55"/>
-    <circle cx="100" cy="100" r="66" fill="url(#xg)"/>
-    <g clip-path="url(#ball)" stroke="#ffc9c0" stroke-opacity=".4" stroke-width="1.5" stroke-linejoin="round">
-      <path d="M100 62L138 124H62Z" fill="#ff8e80" fill-opacity=".22"/>
-      <path d="M100 62L62 124 40 72ZM100 62L138 124 160 72Z" fill="#000" fill-opacity=".12"/>
-      <path d="M62 124H138L100 166Z" fill="#000" fill-opacity=".28"/>
-      <path d="M100 62V34M40 72L34 100M160 72l8 40M62 124l-24 16M138 124l24 16" fill="none"/>
-    </g>
-    <path d="M36 122C-10 148 0 162 50 146 110 128 190 82 194 62" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"/>
-  </symbol>
-</svg>
-
 <header>
   <a class="brand" href="#top">Solless</a>
   <nav aria-label="Apps">
@@ -48,7 +28,7 @@
       <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
       <a class="planet symbol" href="#mercury"><img src="img/mercury-planet.webp" width="210" height="400" alt=""><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
       <a class="planet" href="#luna"><img src="img/luna-planet.webp" width="200" height="200" alt=""><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
-      <a class="planet x" href="#planet-x"><svg aria-hidden="true"><use href="#p-x"/></svg><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
+      <a class="planet x" href="#planet-x"><img src="img/planet-x-planet.webp" width="300" height="234" alt=""><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
     </div>
   </section>
 
@@ -61,7 +41,7 @@
         <p class="buttons"><a class="button" href="https://github.com/AuroraDizon/SolLight/releases/latest">Download Sol Light</a><a class="button quiet" href="https://github.com/AuroraDizon/SolLight">See it on GitHub</a></p>
         <p class="fine">Free and open source. Public beta for Windows, Linux and Android, or any web browser.</p>
       </div>
-      <img class="big" src="img/sol-light.webp" width="880" height="880" alt="The Sol Light logo: a burnt gold sun and earth cross with a starry night behind it">
+      <img class="big" src="img/sol-light.webp" width="880" height="880" alt="The Sol Light logo: a polished gold sun and earth cross in a gold ring, with a starry night behind it">
     </div>
     <div class="wrap shots">
       <figure class="full"><img src="img/watch-together-1600.webp" srcset="img/watch-together-800.webp 800w, img/watch-together-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="909" loading="lazy" alt="Sol Light on a computer: a group chat on the left, and the film everyone is watching on the right"><figcaption>Watching a film together, with the chat beside it</figcaption></figure>
@@ -139,7 +119,7 @@
         <p class="buttons"><a class="button" href="https://github.com/AuroraDizon/planetx/releases/latest">Download Planet X</a><a class="button quiet" href="https://github.com/AuroraDizon/planetx">See it on GitHub</a></p>
         <p class="fine">Free public beta for Windows, Linux and Android. Players can also just open a link in any browser. Not made or endorsed by Wizards of the Coast.</p>
       </div>
-      <img class="big" src="img/planet-x.svg" width="512" height="512" alt="The Planet X logo: a red planet shaped like a twenty-sided die, with a silver ring and an X">
+      <img class="big" src="img/planet-x.webp" width="880" height="880" alt="The Planet X logo: a shiny red metal twenty-sided die with a silver X and a tilted silver ring, in a dark red metal ring">
     </div>
     <div class="wrap shots">
       <figure class="full"><img src="img/planet-x-table-1600.webp" srcset="img/planet-x-table-800.webp 800w, img/planet-x-table-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="1003" loading="lazy" alt="Four heroes on a bridge of floating stones, with the turn order above, the chat beside it and a big red die that landed on 17"><figcaption>The whole table in one window</figcaption></figure>
