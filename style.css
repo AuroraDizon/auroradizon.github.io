@@ -67,7 +67,7 @@ nav a:hover{color:var(--gold)}
 .mercury .shots img{border-color:#e6c7a255}
 .luna .shots img{border-color:#c3d2f255}
 .luna .shots figure{align-content:start}
-.luna h3{color:var(--accent)}
+.luna h3,.px h3{color:var(--accent)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}
