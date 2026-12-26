@@ -65,7 +65,7 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.mercury .shots,.luna .shots,.europa .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol .shots,.mercury .shots,.luna .shots,.europa .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
 .luna .shots img{border-color:#c3d2f255}
