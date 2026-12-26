@@ -9,7 +9,7 @@ It's the front door to the apps made by Solless.
 | **[Sol Light](https://github.com/AuroraDizon/SolLight)** | **[Mercury](https://github.com/AuroraDizon/Mercury)** | **[Luna](https://github.com/AuroraDizon/Luna)** | **[Planet X](https://github.com/AuroraDizon/planetx)** |
 | Private group chat, films, music and books | SSH terminal and file system manager | Desktop clock with your news feeds | Game table for Dungeons & Dragons |
 
-**Coming soon: Europa**, a music player shaped like Jupiter's icy moon, and a server for your own music.
+**New: [Europa](https://github.com/AuroraDizon/Europa)**, a music player shaped like Jupiter's icy moon, and a server for your own music.
 
 ## About this page's files
 
