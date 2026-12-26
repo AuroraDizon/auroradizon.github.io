@@ -2,17 +2,17 @@ const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = s => document.querySelector(s);
 
 /* The solar system. Sizes are half the width and height of each orbit. The planets share one
-   speed and stay a third of a turn apart, so they never bump into each other. */
+   speed and stay a quarter of a turn apart, so they never bump into each other. */
 {
   const box = $("#system"), orbits = [...document.querySelectorAll(".orbit")], planets = [...document.querySelectorAll(".planet")];
-  const start = [3.5, 5.75, 0.75];
+  const start = [3.5, 5.07, 0.36, 1.93];
   let W, H, size, turn = 0, last = 0, held = false;
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.19, .31, .43].map(f => f * W) : [.265, .34, .405].map(f => f * W);
-    const ry = wide ? [.305, .365, .425].map(f => f * H) : [.265, .345, .42].map(f => f * H);
-    const px = wide ? [50, 68, 92] : [34, 44, 56];
+    const rx = wide ? [.165, .255, .345, .435].map(f => f * W) : [.25, .305, .36, .41].map(f => f * W);
+    const ry = wide ? [.265, .325, .38, .43].map(f => f * H) : [.25, .31, .37, .425].map(f => f * H);
+    const px = wide ? [48, 64, 70, 90] : [32, 40, 42, 54];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));

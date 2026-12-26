@@ -53,6 +53,7 @@ nav a:hover{color:var(--gold)}
 .sol{background:#321a06eb}
 .mercury{--accent:#e6c7a2;background:#241f22e6}
 .luna{--accent:#c3d2f2;background:#0e1730e6}
+.europa{--accent:#a9d8ff;background:#1b1347e6}
 .px{--accent:#ff9d92;background:#33070fe6}
 .big{width:min(100%,440px);height:auto;justify-self:center}
 .buttons{display:flex;flex-wrap:wrap;gap:12px}
@@ -64,12 +65,12 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.mercury .shots,.luna .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mercury .shots,.luna .shots,.europa .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
 .luna .shots img{border-color:#c3d2f255}
 .luna .shots figure{align-content:start}
-.luna h3,.px h3{color:var(--accent)}
+.luna h3,.europa h3,.px h3{color:var(--accent)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}
@@ -78,6 +79,12 @@ nav a:hover{color:var(--gold)}
 .luna .shots:not(.live) figure.whole img:not(.works){object-fit:contain;object-position:center;background:#08070f}
 .luna .shots .works{width:min(100%,320px);margin-inline:auto}
 .luna .shots:not(.live) figure:nth-last-child(-n+2){align-content:center}
+.soon{justify-self:start;padding:4px 18px 5px;border-radius:20px;border:1px solid #a9d8ff90;background:#a9d8ff1c;color:#d5ebff;font-weight:600}
+.europa .shots img{border-color:#a9d8ff50}
+.europa .shots figure{align-content:start}
+.europa .shots figure:not(.full) img{aspect-ratio:1.6;object-fit:cover}
+.europa .shots figure.whole img{object-fit:contain;background:#05060d}
+.app>.credit{display:block;margin-top:32px;max-width:none}
 .px .shots img{border-color:#ff9d9255}
 .px .shots .tall img{aspect-ratio:1.44;object-fit:cover;object-position:top}
 .app>.roll{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:56px}
