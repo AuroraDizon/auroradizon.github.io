@@ -39,6 +39,12 @@ nav a:hover{color:var(--gold)}
 .planet.symbol .tip{bottom:calc(100% + 26px)}
 .planet.x img{width:calc(var(--s)*1.36);height:auto}
 .planet b{font:20px/1.2 Fell,Georgia,serif;text-shadow:0 0 6px var(--night),0 0 2px var(--night)}
+.planet.moon{width:60px;margin-left:-30px;z-index:7}
+.planet.moon b{font-size:17px}
+.planet.moon.above{z-index:5}
+.planet.moon.above b{position:absolute;bottom:100%}
+.planet.moon.above .tip{bottom:calc(100% + 30px)}
+.orbit.moon{border-color:#c9d0e030}
 .planet:hover img,.sun:hover img{scale:1.1}
 .tip{position:absolute;bottom:calc(100% + 14px);left:50%;translate:calc(-50% + var(--dx,0px)) 6px;width:max-content;max-width:230px;padding:10px 16px;border:1px solid #dc9f52a0;border-radius:14px;background:#0a0c18f2;box-shadow:0 10px 30px #000a;font-size:18px;line-height:1.3;text-align:center;text-wrap:balance;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,translate .2s}
 .planet:focus-visible,.sun:focus-visible{z-index:10}
@@ -52,6 +58,7 @@ nav a:hover{color:var(--gold)}
 .fine{font-size:16px;color:var(--soft)}
 .sol{background:#321a06eb}
 .mercury{--accent:#e6c7a2;background:#241f22e6}
+.terra{--accent:#9cc4ff;background:#071a33e6}
 .luna{--accent:#c3d2f2;background:#0e1730e6}
 .europa{--accent:#a9d8ff;background:#1b1347e6}
 .px{--accent:#ff9d92;background:#33070fe6}
@@ -65,12 +72,13 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.sol .shots,.mercury .shots,.luna .shots,.europa .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol .shots,.mercury .shots,.terra .shots,.luna .shots,.europa .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
+.terra .shots img{border-color:#9cc4ff50}
 .luna .shots img{border-color:#c3d2f255}
 .luna .shots figure{align-content:start}
-.luna h3,.europa h3,.px h3{color:var(--accent)}
+.terra h3,.luna h3,.europa h3,.px h3{color:var(--accent)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}
@@ -113,5 +121,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 4
   header{padding:0 16px}.wrap{width:calc(100% - 32px)}
   nav{gap:0;flex:1;justify-content:space-between;font-size:16px}
   .brand{display:none}
+  .planet b{font-size:18px}.planet.moon b{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}

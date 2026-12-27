@@ -5,11 +5,12 @@ const $ = s => document.querySelector(s);
    with the old file for a while. */
 
 /* The solar system. Sizes are half the width and height of each orbit. The planets share one
-   speed and stay a quarter of a turn apart, so they never bump into each other. */
+   speed and stay a quarter of a turn apart, so they never bump into each other. Luna goes round Terra Nova. */
 {
-  const box = $("#system"), orbits = [...document.querySelectorAll(".orbit")], planets = [...document.querySelectorAll(".planet")];
+  const box = $("#system"), orbits = [...document.querySelectorAll(".orbit:not(.moon)")], planets = [...document.querySelectorAll(".planet:not(.moon)")];
+  const moon = $(".planet.moon"), path = $(".orbit.moon"), home = 1; // Terra Nova is the second planet
   const start = [3.5, 5.07, 0.36, 1.93];
-  let W, H, size, turn = 0, last = 0, held = false;
+  let W, H, size, near, turn = 0, last = 0, held = false;
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
@@ -19,15 +20,27 @@ const $ = s => document.querySelector(s);
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));
+    near = wide ? {rx: 92, ry: 78, px: 34, down: 14} : {rx: 64, ry: 58, px: 24, down: 13};
+    path.style.width = near.rx * 2 + "px"; path.style.height = near.ry * 2 + "px";
+    moon.style.setProperty("--s", near.px + "px");
     place();
+  }
+  function put(p, x, top){
+    // keep the description box inside the window when its planet is near the edge
+    const room = Math.max(0, W / 2 - 123);
+    p.style.setProperty("--dx", Math.max(-room, Math.min(room, x)) - x + "px");
+    p.style.transform = `translate(${x}px,${top}px)`;
   }
   function place(){
     planets.forEach((p, i) => {
-      const a = start[i] + turn, s = size[i], x = Math.cos(a) * s.rx;
-      // keep the description box inside the window when its planet is near the edge
-      const room = Math.max(0, W / 2 - 123);
-      p.style.setProperty("--dx", Math.max(-room, Math.min(room, x)) - x + "px");
-      p.style.transform = `translate(${x}px,${Math.sin(a) * s.ry - s.px / 2}px)`;
+      const a = start[i] + turn, s = size[i], x = Math.cos(a) * s.rx, y = Math.sin(a) * s.ry;
+      put(p, x, y - s.px / 2);
+      if (i !== home) return;
+      // three times round for one of Terra Nova's, and always on the outside when that is above or below the sun
+      const b = Math.PI + a * 3, up = Math.sin(b) < 0;
+      put(moon, x + Math.cos(b) * near.rx, y + near.down + Math.sin(b) * near.ry - near.px / 2);
+      moon.classList.toggle("above", up); // its name stays clear of Terra Nova
+      path.style.transform = `translate(${x}px,${y + near.down}px)`;
     });
   }
   function move(t){
@@ -35,7 +48,7 @@ const $ = s => document.querySelector(s);
     last = t; requestAnimationFrame(move);
   }
   // hold still while someone is aiming at a planet
-  for (const p of planets) {
+  for (const p of [...planets, moon]) {
     for (const e of ["pointerenter", "focus"]) p.addEventListener(e, () => held = true);
     for (const e of ["pointerleave", "blur"]) p.addEventListener(e, () => held = false);
   }
