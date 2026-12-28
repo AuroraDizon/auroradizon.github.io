@@ -18,7 +18,7 @@ It's the front door to the apps made by Solless.
 ## About this page's files
 
 It's a plain web page with nothing to build. `index.html` holds the words, `style.css` the colors and layout,
-`site.js` the moving sky, the clock and the die, and `img/` the logos and pictures.
+`site.js` the moving sky, the clock and the die, `belt.js` the asteroid belt, and `img/` the logos and pictures.
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
 Planet X is not made or endorsed by Wizards of the Coast.

@@ -23,12 +23,12 @@ header a{text-decoration:none;display:inline-flex;align-items:center;min-height:
 nav{display:flex;gap:24px}
 nav a:hover{color:var(--gold)}
 
-.hero{text-align:center;padding-block:clamp(12px,3vh,32px) 40px;overflow:clip}
+.hero{text-align:center;padding-block:clamp(12px,3vh,32px) 76px;overflow:clip}
 .hero p{margin:8px auto 0;color:var(--soft)}
-#system{position:relative;width:min(1200px,100%);height:clamp(430px,100vh - 210px,640px);margin:auto}
+#system{position:relative;width:min(1200px,100%);height:clamp(460px,100vh - 180px,660px);margin:46px auto 0}
 .orbit{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px solid #c9d0e045;border-radius:50%}
 .sun,.planet{position:absolute;left:50%;top:50%;text-decoration:none}
-.sun{width:clamp(86px,15vw,168px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
+.sun{width:clamp(78px,15vw,152px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
 /* the wide, faint part of the sun's glow */
 .sun::before{content:"";position:absolute;z-index:-1;inset:-180px;pointer-events:none;background:radial-gradient(closest-side,rgb(184 105 28/0.222) calc(100% - 234px),rgb(184 105 28/0.208) calc(100% - 208px),rgb(184 105 28/0.185) calc(100% - 182px),rgb(184 105 28/0.154) calc(100% - 156px),rgb(184 105 28/0.117) calc(100% - 130px),rgb(184 105 28/0.081) calc(100% - 104px),rgb(184 105 28/0.050) calc(100% - 78px),rgb(184 105 28/0.027) calc(100% - 52px),rgb(184 105 28/0.013) calc(100% - 26px),rgb(184 105 28/0.000) calc(100% - 0px))}
 .sun img{transition:scale .25s;display:block;width:100%;height:auto}
@@ -44,6 +44,7 @@ nav a:hover{color:var(--gold)}
 .planet.moon.above{z-index:5}
 .planet.moon.above b{position:absolute;bottom:100%}
 .planet.moon.above .tip{bottom:calc(100% + 30px)}
+#belt{position:absolute;inset:0;pointer-events:none}
 .orbit.moon{border-color:#c9d0e030}
 .planet:hover img,.sun:hover img{scale:1.1}
 .tip{position:absolute;bottom:calc(100% + 14px);left:50%;translate:calc(-50% + var(--dx,0px)) 6px;width:max-content;max-width:230px;padding:10px 16px;border:1px solid #dc9f52a0;border-radius:14px;background:#0a0c18f2;box-shadow:0 10px 30px #000a;font-size:18px;line-height:1.3;text-align:center;text-wrap:balance;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,translate .2s}
