@@ -76,7 +76,7 @@ const $ = s => document.querySelector(s);
 {
   const c = $("#sky"), g = c.getContext("2d"), R = Math.random;
   const tints = ["255,255,255", "255,244,220", "220,232,255", "255,226,180", "200,215,255"];
-  let W = 0, H = 0, band, stars = [], falls = [], last = 0;
+  let W = 0, H = 0, d = 1, band, stars = [], falls = [], last = 0;
   function cloud(k, x, y, r, col, a){
     const q = k.createRadialGradient(x, y, 0, x, y, r);
     q.addColorStop(0, `rgba(${col},${a})`); q.addColorStop(1, `rgba(${col},0)`);
@@ -94,8 +94,8 @@ const $ = s => document.querySelector(s);
     return b;
   }
   function reset(){
-    const d = Math.min(devicePixelRatio || 1, 2);
-    W = innerWidth; H = innerHeight; c.width = W * d; c.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
+    d = Math.min(devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight; c.width = W * d; c.height = H * d;
     band = paintBand(); falls = [];
     stars = Array.from({length: Math.round(W * H / 1900)}, () => ({x: R() * W, y: R() * H, r: R() ** 4 * 2.1 + .35, p: R() * 6.3, s: .3 + R() * 1.6, c: tints[R() * 5 | 0]}));
   }
@@ -118,7 +118,7 @@ const $ = s => document.querySelector(s);
   function dot(x, y, r, col, a){ g.fillStyle = `rgba(${col},${a})`; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.fill(); }
   function draw(t){
     const dt = last ? Math.min(100, t - last) / 16.67 : 1; last = t;
-    g.clearRect(0, 0, W, H); g.drawImage(band, 0, 0);
+    g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, W, H); g.drawImage(band, 0, 0);
     for (const s of stars) {
       const a = still ? .75 : .65 + .35 * Math.sin(s.p + t / 1000 * s.s);
       dot(s.x, s.y, Math.min(s.r, .7 + s.r * .2), s.c, a);
@@ -142,6 +142,8 @@ const $ = s => document.querySelector(s);
     if (innerWidth === W && Math.abs(innerHeight - H) < 150) return;
     clearTimeout(timer); timer = setTimeout(() => { reset(); if (still) draw(0); }, 150);
   });
+  // when the graphics card starts anew, the browser forgets the pictures and the scale
+  c.addEventListener("contextrestored", () => { for (const k in glows) delete glows[k]; reset(); if (still) draw(0); });
   reset(); requestAnimationFrame(draw);
 }
 
