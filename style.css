@@ -61,6 +61,8 @@ nav a:hover{color:var(--gold)}
 .terra{--accent:#9cc4ff;background:#071a33e6}
 .luna{--accent:#c3d2f2;background:#0e1730e6}
 .europa{--accent:#a9d8ff;background:#1b1347e6}
+.neptune{--accent:#a6d6ff;background:#071a3ce6}
+.tempest{--accent:#ecd293;background:#0d0b09ee}
 .px{--accent:#ff9d92;background:#33070fe6}
 .big{width:min(100%,440px);height:auto;justify-self:center}
 .buttons{display:flex;flex-wrap:wrap;gap:12px}
@@ -72,7 +74,7 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.sol .shots,.mercury .shots,.terra .shots,.luna .shots,.europa .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol .shots,.mercury .shots,.terra .shots,.luna .shots,.europa .shots,.neptune .shots,.tempest .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
 .terra .shots img{border-color:#9cc4ff50}
@@ -88,6 +90,10 @@ nav a:hover{color:var(--gold)}
 .luna .shots .works{width:min(100%,320px);margin-inline:auto}
 .luna .shots:not(.live) figure:nth-last-child(-n+2){align-content:center}
 .soon{justify-self:start;padding:4px 18px 5px;border-radius:20px;border:1px solid #a9d8ff90;background:#a9d8ff1c;color:#d5ebff;font-weight:600}
+.tempest .soon{border-color:#ecd29390;background:#ecd2931c;color:#f7e6c2}
+.neptune .shots img{border-color:#a6d6ff50}
+.tempest .shots img{border-color:#ecd29350}
+.app>.shots.one{margin-top:32px}
 .europa .shots img{border-color:#a9d8ff50}
 .europa .shots figure{align-content:start}
 .europa .shots figure:not(.full) img{aspect-ratio:1.6;object-fit:cover}
@@ -119,7 +125,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 4
 }
 @media(max-width:560px){
   header{padding:0 16px}.wrap{width:calc(100% - 32px)}
-  nav{gap:0;flex:1;justify-content:space-between;font-size:16px}
+  nav{gap:16px;flex:1;overflow-x:auto;white-space:nowrap;scrollbar-width:none;font-size:16px}
+  nav a{flex:none}
   .brand{display:none}
   .planet b{font-size:18px}.planet.moon b{font-size:15px}
 }

@@ -13,6 +13,8 @@ It's the front door to the apps made by Solless.
 
 **[Europa](https://github.com/AuroraDizon/Europa)**, a music player shaped like Jupiter's icy moon, and a server for your own music.
 
+**Coming soon:** Neptune, a calm place to write a novel, and Tempest, a PDF notebook for your pen.
+
 ## About this page's files
 
 It's a plain web page with nothing to build. `index.html` holds the words, `style.css` the colors and layout,

@@ -5,24 +5,29 @@ const $ = s => document.querySelector(s);
    with the old file for a while. */
 
 /* The solar system. Sizes are half the width and height of each orbit. The planets share one
-   speed and stay a quarter of a turn apart, so they never bump into each other. Luna goes round Terra Nova. */
+   speed and stay a fifth of a turn apart, so they never bump into each other. Luna goes round Terra Nova,
+   and Tempest round Neptune (data-round in index.html). */
 {
   const box = $("#system"), orbits = [...document.querySelectorAll(".orbit:not(.moon)")], planets = [...document.querySelectorAll(".planet:not(.moon)")];
-  const moon = $(".planet.moon"), path = $(".orbit.moon"), home = 1; // Terra Nova is the second planet
-  const start = [3.5, 5.07, 0.36, 1.93];
+  const paths = [...document.querySelectorAll(".orbit.moon")];
+  const moons = [...document.querySelectorAll(".planet.moon")].map((el, i) => ({el, path: paths[i], home: planets.findIndex(p => p.getAttribute("href") === el.dataset.round)}));
+  const start = [3.5, 6.01, 2.24, 4.76, 0.99];
   let W, H, size, near, turn = 0, last = 0, held = false;
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.165, .255, .345, .435].map(f => f * W) : [.25, .305, .36, .41].map(f => f * W);
-    const ry = wide ? [.265, .325, .38, .43].map(f => f * H) : [.25, .31, .37, .425].map(f => f * H);
-    const px = wide ? [48, 64, 70, 82] : [32, 40, 42, 54];
+    const rx = wide ? [.165, .25, .32, .385, .445].map(f => f * W) : [.24, .285, .33, .37, .41].map(f => f * W);
+    const ry = wide ? [.255, .305, .35, .392, .432].map(f => f * H) : [.24, .29, .34, .385, .428].map(f => f * H);
+    const px = wide ? [48, 64, 68, 74, 82] : [32, 40, 40, 44, 52];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));
     near = wide ? {rx: 92, ry: 78, px: 34, down: 14} : {rx: 64, ry: 58, px: 24, down: 13};
-    path.style.width = near.rx * 2 + "px"; path.style.height = near.ry * 2 + "px";
-    moon.style.setProperty("--s", near.px + "px");
+    for (const m of moons) {
+      m.rx = Math.min(near.rx, W / 2 - size[m.home].rx - near.px / 2 - 2); // it stays on the screen
+      m.path.style.width = m.rx * 2 + "px"; m.path.style.height = near.ry * 2 + "px";
+      m.el.style.setProperty("--s", near.px + "px");
+    }
     place();
   }
   function put(p, x, top){
@@ -35,12 +40,13 @@ const $ = s => document.querySelector(s);
     planets.forEach((p, i) => {
       const a = start[i] + turn, s = size[i], x = Math.cos(a) * s.rx, y = Math.sin(a) * s.ry;
       put(p, x, y - s.px / 2);
-      if (i !== home) return;
-      // three times round for one of Terra Nova's, and always on the outside when that is above or below the sun
-      const b = Math.PI + a * 3, up = Math.sin(b) < 0;
-      put(moon, x + Math.cos(b) * near.rx, y + near.down + Math.sin(b) * near.ry - near.px / 2);
-      moon.classList.toggle("above", up); // its name stays clear of Terra Nova
-      path.style.transform = `translate(${x}px,${y + near.down}px)`;
+      for (const m of moons) if (i === m.home) {
+        // three times round for one of its planet's, and always on the outside when that is above or below the sun
+        const b = Math.PI + a * 3, up = Math.sin(b) < 0;
+        put(m.el, x + Math.cos(b) * m.rx, y + near.down + Math.sin(b) * near.ry - near.px / 2);
+        m.el.classList.toggle("above", up); // its name stays clear of the planet
+        m.path.style.transform = `translate(${x}px,${y + near.down}px)`;
+      }
     });
   }
   function move(t){
@@ -48,7 +54,7 @@ const $ = s => document.querySelector(s);
     last = t; requestAnimationFrame(move);
   }
   // hold still while someone is aiming at a planet
-  for (const p of [...planets, moon]) {
+  for (const p of [...planets, ...moons.map(m => m.el)]) {
     for (const e of ["pointerenter", "focus"]) p.addEventListener(e, () => held = true);
     for (const e of ["pointerleave", "blur"]) p.addEventListener(e, () => held = false);
   }

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <title>The Solless system of apps</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, Mercury, a starry SSH terminal and file manager, Terra Nova, a launcher shaped like a solar system, Luna, a starry desktop clock, Planet X, a game table for Dungeons &amp; Dragons, and Europa, a music player and server.">
+<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, Mercury, a starry SSH terminal and file manager, Terra Nova, a launcher shaped like a solar system, Luna, a starry desktop clock, Planet X, a game table for Dungeons &amp; Dragons, Europa, a music player and server, and coming soon: Neptune, for writing novels, and Tempest, a PDF notebook for your pen.">
 <meta name="theme-color" content="#04050b">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -15,7 +15,7 @@
 <header>
   <a class="brand" href="#top">Solless</a>
   <nav aria-label="Apps">
-    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#terra-nova">Terra Nova</a><a href="#luna">Luna</a><a href="#europa">Europa</a><a href="#planet-x">Planet X</a>
+    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#terra-nova">Terra Nova</a><a href="#luna">Luna</a><a href="#europa">Europa</a><a href="#neptune">Neptune</a><a href="#tempest">Tempest</a><a href="#planet-x">Planet X</a>
   </nav>
 </header>
 
@@ -24,13 +24,15 @@
     <h1>Our solar system of apps</h1>
     <p>Choose the sun or a planet to see what it does.</p>
     <div id="system">
-      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit moon"></i>
+      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit moon"></i><i class="orbit moon"></i>
       <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
       <a class="planet symbol" href="#mercury"><img src="img/mercury-planet.webp" width="210" height="400" alt=""><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
       <a class="planet" href="#terra-nova"><img src="img/terra-nova-planet.webp" width="240" height="240" alt=""><b>Terra Nova</b><span class="tip">Launcher for your apps, games and websites</span></a>
       <a class="planet" href="#europa"><img src="img/europa-planet.webp" width="240" height="240" alt=""><b>Europa</b><span class="tip">Music player and server for your own music</span></a>
+      <a class="planet" href="#neptune"><img src="img/neptune-planet.webp" width="260" height="260" alt=""><b>Neptune</b><span class="tip">Write your novel with a planet outside the window. Coming soon</span></a>
       <a class="planet x" href="#planet-x"><img src="img/planet-x-planet.webp" width="300" height="234" alt=""><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
-      <a class="planet moon" href="#luna"><img src="img/luna-planet.webp" width="200" height="200" alt=""><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
+      <a class="planet moon" data-round="#terra-nova" href="#luna"><img src="img/luna-planet.webp" width="200" height="200" alt=""><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
+      <a class="planet moon" data-round="#neptune" href="#tempest"><img src="img/tempest-planet.webp" width="200" height="200" alt=""><b>Tempest</b><span class="tip">PDF notebook for your pen, on two tablets at once. Coming soon</span></a>
     </div>
   </section>
 
@@ -191,6 +193,57 @@
     <p class="wrap links"><a href="https://github.com/AuroraDizon/Europa#readme">Guide</a><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/AuroraDizon/Europa/issues">Report a problem</a></p>
   </section>
 
+  <section class="app neptune" id="neptune">
+    <div class="wrap">
+      <div class="text">
+        <h2>Neptune</h2>
+        <p class="soon">Coming soon</p>
+        <p class="lead">A calm place to write a novel, with a planet outside the window.</p>
+        <p>A page with only your words on it, and the tools out of sight until you reach for them. Chapters, scenes, notes and plot lines are a click away. Behind the page, Neptune turns so slowly that you hardly notice.</p>
+        <p>Coming from Scrivener? Neptune brings in your Scrivener project, with its chapters, scenes and notes.</p>
+        <p class="fine">For Windows and Android.</p>
+      </div>
+      <img class="big" src="img/neptune.webp" width="880" height="880" alt="Neptune: a deep blue globe with a great dark storm and thin white clouds, half in shadow">
+    </div>
+    <div class="wrap shots">
+      <figure class="full"><img src="img/neptune-page-1600.webp" srcset="img/neptune-page-800.webp 800w, img/neptune-page-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="1000" loading="lazy" alt="A page of a novel on frosted glass, with the blue curve of Neptune and its dark storm behind it"><figcaption>Your words, and a window on Neptune</figcaption></figure>
+    </div>
+    <div class="wrap three">
+      <div><h3>Bring your novel with you</h3><p>Import a Scrivener project and carry on where you were. An ordinary Word copy of every novel is always kept in your Documents.</p></div>
+      <div><h3>Nothing gets lost</h3><p>Time warp keeps whole snapshots of your novel, so you can go back to how it was. Your PC and tablet stay the same through your own computer at home, and your words are locked before they leave the device.</p></div>
+      <div><h3>Make it yours</h3><p>Fifteen themes or your own colors, more stars or none, and as much frosted glass as you like. Your PDFs and Tempest notebooks open beside the page.</p></div>
+    </div>
+    <div class="wrap shots one">
+      <figure class="full"><img src="img/neptune-colors-1600.webp" srcset="img/neptune-colors-800.webp 800w, img/neptune-colors-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="1000" loading="lazy" alt="The same page in warm Mars colors, with the planet dyed to match and the settings open beside it"><figcaption>Every color can change, even the planet</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="app tempest" id="tempest">
+    <div class="wrap">
+      <div class="text">
+        <h2>Tempest</h2>
+        <p class="soon">Coming soon</p>
+        <p class="lead">A PDF notebook for your pen, named after Neptune&#39;s storms.</p>
+        <p>Write on your own PDFs and pictures, or on blank, lined and dotted paper. The page fits the screen and stays still under your hand. Swipe for the next one, and swipe past the end for a new one.</p>
+        <p>Open the same PDF on two tablets and write on both at once. Within moments, each one shows what the other wrote.</p>
+        <p class="fine">For Android tablets and Windows. Syncing goes through your own Windows PC or home server.</p>
+      </div>
+      <img class="big" src="img/tempest.webp" width="880" height="880" alt="The Tempest logo: an engraved golden fountain pen nib in front of a starry night, in a polished black ring">
+    </div>
+    <div class="wrap shots">
+      <figure class="full"><img src="img/tempest-two-1600.webp" srcset="img/tempest-two-800.webp 800w, img/tempest-two-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="1100" loading="lazy" alt="The same PDF page on two tablets, with the red and blue marks of both writers on each"><figcaption>Two tablets, one PDF: red was written on one, blue on the other</figcaption></figure>
+    </div>
+    <div class="wrap three">
+      <div><h3>Real pen tips</h3><p>A fountain pen, a brush and a copperplate nib that swells as you press. Chisel tip, italic, quill and scroll pens with a flat edge you can turn to your own angle, also for left-handed writers.</p></div>
+      <div><h3>Write together</h3><p>Everyone&#39;s strokes are joined, so nobody&#39;s writing is lost, even when a tablet was offline for a while. Pages are locked before they leave the tablet.</p></div>
+      <div><h3>Still an ordinary PDF</h3><p>Every notebook is also saved as a normal PDF with your writing on it, for any other app. Layers, highlighters, bookmark tabs, and handwriting turned into text.</p></div>
+    </div>
+    <div class="wrap shots">
+      <figure><img src="img/tempest-pens-1600.webp" srcset="img/tempest-pens-800.webp 800w, img/tempest-pens-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="Loops written with six pens, from a hairline copperplate to a broad chisel tip, with the pen chooser open"><figcaption>Fountain pen, copperplate, chisel tip, italic, quill and scroll pen</figcaption></figure>
+      <figure><img src="img/tempest-page-1600.webp" srcset="img/tempest-page-800.webp 800w, img/tempest-page-1600.webp 1600w" sizes="(max-width:820px) 92vw, 560px" width="1600" height="1000" loading="lazy" alt="A PDF about the moons of Neptune with a highlighted sentence and bookmark tabs at the side"><figcaption>The whole page, as large as fits</figcaption></figure>
+    </div>
+  </section>
+
   <section class="app px" id="planet-x">
     <div class="wrap">
       <div class="text">
@@ -239,6 +292,6 @@
     <p class="fine">This page has no cookies and no tracking.</p>
   </div>
 </footer>
-<script src="site.js?v=8"></script>
+<script src="site.js?v=10"></script>
 </body>
 </html>
