@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <title>The Solless system of apps</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, Mercury, a starry SSH terminal and file manager, Terra Nova, a launcher shaped like a solar system, Luna, a starry desktop clock, Planet X, a game table for Dungeons &amp; Dragons, Europa, a music player and server, Neptune, for writing novels, and Tempest, a PDF notebook for your pen.">
+<meta name="description" content="Apps by Solless: Sol Light, a private group chat you run yourself, Mercury, a starry SSH terminal and file manager, Jupitoria, for tidying and converting your files, Terra Nova, a launcher shaped like a solar system, Luna, a starry desktop clock, Planet X, a game table for Dungeons &amp; Dragons, Europa, a music player and server, Neptune, for writing novels, and Tempest, a PDF notebook for your pen.">
 <meta name="theme-color" content="#04050b">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -15,7 +15,7 @@
 <header>
   <a class="brand" href="#top">Solless</a>
   <nav aria-label="Apps">
-    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#terra-nova">Terra Nova</a><a href="#luna">Luna</a><a href="#europa">Europa</a><a href="#neptune">Neptune</a><a href="#tempest">Tempest</a><a href="#planet-x">Planet X</a>
+    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#jupitoria">Jupitoria</a><a href="#terra-nova">Terra Nova</a><a href="#luna">Luna</a><a href="#europa">Europa</a><a href="#neptune">Neptune</a><a href="#tempest">Tempest</a><a href="#planet-x">Planet X</a>
   </nav>
 </header>
 
@@ -25,15 +25,16 @@
     <p>Choose the sun or a planet to see what it does.</p>
     <div id="system">
       <canvas id="belt" aria-hidden="true"></canvas>
-      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit moon"></i><i class="orbit moon"></i>
+      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit moon"></i><i class="orbit moon"></i><i class="orbit moon"></i>
       <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
       <a class="planet symbol" href="#mercury"><img src="img/mercury-planet.webp" width="210" height="400" alt=""><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
       <a class="planet" href="#terra-nova"><img src="img/terra-nova-planet.webp" width="240" height="240" alt=""><b>Terra Nova</b><span class="tip">Launcher for your apps, games and websites</span></a>
       <span class="planet" tabindex="0"><img src="img/pallas-planet.webp" width="384" height="384" alt=""><b>Pallas</b><span class="tip">Turns your voice into text, all on your own PC. Coming soon</span></span>
-      <a class="planet" href="#europa"><img src="img/europa-planet.webp" width="240" height="240" alt=""><b>Europa</b><span class="tip">Music player and server for your own music</span></a>
+      <a class="planet" href="#jupitoria"><img src="img/jupitoria-planet.webp" width="280" height="280" alt=""><b>Jupitoria</b><span class="tip">Converts, renames and tidies your files</span></a>
       <a class="planet" href="#neptune"><img src="img/neptune-planet.webp" width="260" height="260" alt=""><b>Neptune</b><span class="tip">Write your novel with a planet outside the window</span></a>
       <a class="planet x" href="#planet-x"><img src="img/planet-x-planet.webp" width="300" height="234" alt=""><b>Planet X</b><span class="tip">Game table for Dungeons &amp; Dragons</span></a>
       <a class="planet moon" data-round="#terra-nova" href="#luna"><img src="img/luna-planet.webp" width="200" height="200" alt=""><b>Luna</b><span class="tip">Desktop clock with your news feeds</span></a>
+      <a class="planet moon" data-round="#jupitoria" href="#europa"><img src="img/europa-planet.webp" width="240" height="240" alt=""><b>Europa</b><span class="tip">Music player and server for your own music</span></a>
       <a class="planet moon" data-round="#neptune" href="#tempest"><img src="img/tempest-planet.webp" width="200" height="200" alt=""><b>Tempest</b><span class="tip">PDF notebook for your pen, on two tablets at once</span></a>
     </div>
   </section>
@@ -86,6 +87,33 @@
       <figure class="full"><img src="img/mercury-skies-1600.webp" srcset="img/mercury-skies-800.webp 800w, img/mercury-skies-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="720" loading="lazy" alt="Mercury in all ten color skies: Sol gold, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto"><figcaption>Ten skies, from the sun to Pluto</figcaption></figure>
     </div>
     <p class="wrap links"><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/AuroraDizon/Mercury/issues">Report a problem</a></p>
+  </section>
+
+  <section class="app jup" id="jupitoria">
+    <div class="wrap">
+      <div class="text">
+        <h2>Jupitoria</h2>
+        <p class="lead">Tidy your files, and make your videos smaller, in one simple window.</p>
+        <p>Two folders side by side, and Jupiter&#39;s clouds drifting behind them. Drag files across, give a whole season of a show proper names in a few clicks, or turn big videos into small ones while you carry on.</p>
+        <p class="buttons"><a class="button" href="https://github.com/AuroraDizon/Jupitoria/releases/latest">Download Jupitoria</a><a class="button quiet" href="https://github.com/AuroraDizon/Jupitoria">See it on GitHub</a></p>
+        <p class="fine">Free and open source. Public beta for 64-bit Windows 10 and 11.</p>
+      </div>
+      <img class="big" src="img/jupitoria.webp" width="880" height="880" alt="The Jupitoria logo: the planet Jupiter with its Great Red Spot">
+    </div>
+    <div class="wrap shots">
+      <figure class="full"><img src="img/jupitoria-convert-1600.webp" srcset="img/jupitoria-convert-800.webp 800w, img/jupitoria-convert-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="940" loading="lazy" alt="Two folders side by side, with a panel beside them where a video is being converted and two files are done"><figcaption>Converting beside your files, so you can carry on</figcaption></figure>
+    </div>
+    <div class="wrap three">
+      <div><h3>Convert</h3><p>Videos, music and pictures, smaller or in a kind that plays everywhere. It uses your graphics card when it can. Every new copy is checked, and the original stays until you say so.</p></div>
+      <div><h3>Tidy</h3><p>Rename many files at once, put back lost endings like .mkv, and sort shows by season. Each has a preview and an Undo. Find files you have twice, zip and unzip.</p></div>
+      <div><h3>Reach your server</h3><p>Copy files to and from a server over SFTP and use the same tools there, with an SSH terminal or PowerShell beside your files.</p></div>
+    </div>
+    <div class="wrap shots">
+      <figure><img src="img/jupitoria-rename-1080.webp" srcset="img/jupitoria-rename-800.webp 800w, img/jupitoria-rename-1080.webp 1080w" sizes="(max-width:820px) 92vw, 560px" width="1080" height="635" loading="lazy" alt="A window showing four long episode names and the tidy names they will get"><figcaption>A whole season, renamed at once</figcaption></figure>
+      <figure><img src="img/jupitoria-twins-1080.webp" srcset="img/jupitoria-twins-800.webp 800w, img/jupitoria-twins-1080.webp 1080w" sizes="(max-width:820px) 92vw, 560px" width="1080" height="635" loading="lazy" alt="Sets of files that are exactly the same, with all but the oldest ticked"><figcaption>The same file twice? One copy always stays</figcaption></figure>
+      <figure class="full"><img src="img/jupitoria-terminal-1600.webp" srcset="img/jupitoria-terminal-800.webp 800w, img/jupitoria-terminal-1600.webp 1600w" sizes="(max-width:1200px) 92vw, 1160px" width="1600" height="940" loading="lazy" alt="PowerShell listing a folder on the left, and the same files on the right"><figcaption>PowerShell beside your files</figcaption></figure>
+    </div>
+    <p class="wrap links"><a href="https://github.com/AuroraDizon/Jupitoria#readme">Guide</a><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/AuroraDizon/Jupitoria/issues">Report a problem</a></p>
   </section>
 
   <section class="app terra" id="terra-nova">
@@ -296,7 +324,7 @@
     <p class="fine">This page has no cookies and no tracking.</p>
   </div>
 </footer>
-<script src="belt.js?v=11"></script>
-<script src="site.js?v=11"></script>
+<script src="belt.js?v=12"></script>
+<script src="site.js?v=12"></script>
 </body>
 </html>

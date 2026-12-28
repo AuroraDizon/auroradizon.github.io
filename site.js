@@ -6,7 +6,7 @@ const $ = s => document.querySelector(s);
 
 /* The solar system. Sizes are half the width and height of each orbit. The planets share one
    speed and stay a sixth of a turn apart, so they never bump into each other. Luna goes round Terra Nova,
-   and Tempest round Neptune (data-round in index.html). */
+   Europa round Jupitoria, and Tempest round Neptune (data-round in index.html). */
 {
   const box = $("#system"), orbits = [...document.querySelectorAll(".orbit:not(.moon)")], planets = [...document.querySelectorAll(".planet:not(.moon)")];
   const paths = [...document.querySelectorAll(".orbit.moon")];
@@ -18,7 +18,7 @@ const $ = s => document.querySelector(s);
     const wide = W > 700;
     const rx = wide ? [.158, .225, .29, .347, .385, .445].map(f => f * W) : [.23, .272, .312, .348, .37, .41].map(f => f * W);
     const ry = wide ? [.25, .29, .332, .372, .402, .432].map(f => f * H) : [.24, .282, .326, .368, .399, .43].map(f => f * H);
-    const px = wide ? [48, 64, 46, 68, 74, 82] : [32, 40, 32, 40, 44, 52];
+    const px = wide ? [48, 64, 46, 86, 74, 82] : [32, 40, 32, 48, 44, 52];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));
