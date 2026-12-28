@@ -13,6 +13,8 @@ It's the front door to the apps made by Solless.
 
 **[Europa](https://github.com/AuroraDizon/Europa)**, a music player shaped like Jupiter's icy moon, and a server for your own music.
 
+**New: [Pallas](https://github.com/AuroraDizon/Pallas)**, a cratered asteroid that writes down what you say, all on your own PC.
+
 **New: [Neptune](https://github.com/AuroraDizon/Neptune)**, a calm place to write a novel, and **[Tempest](https://github.com/AuroraDizon/Tempest)**, a PDF notebook for your pen.
 
 ## About this page's files
