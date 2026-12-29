@@ -66,7 +66,7 @@ nav a:hover{color:var(--gold)}
 .europa{--accent:#a9d8ff;background:#1b1347e6}
 .neptune{--accent:#a6d6ff;background:#071a3ce6}
 .tempest{--accent:#ecd293;background:#0d0b09ee}
-.pluto{--accent:#efc3aa;background:#21131be6}
+.pluto{--accent:#e2b872;background:#1d1108ea}
 .px{--accent:#ff9d92;background:#33070fe6}
 .big{width:min(100%,440px);height:auto;justify-self:center}
 .buttons{display:flex;flex-wrap:wrap;gap:12px}
@@ -106,7 +106,7 @@ nav a:hover{color:var(--gold)}
 .europa .shots figure:not(.full) img{aspect-ratio:1.6;object-fit:cover}
 .europa .shots figure.whole img{object-fit:contain;background:#05060d}
 .app>.credit{display:block;margin-top:32px;max-width:none}
-.pluto .shots img{border-color:#efc3aa50}
+.pluto .shots img{border-color:#e2b87250}
 .px .shots img{border-color:#ff9d9255}
 .px .shots .tall img{aspect-ratio:1.44;object-fit:cover;object-position:top}
 .app>.roll{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:56px}
