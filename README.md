@@ -24,3 +24,4 @@ It's a plain web page with nothing to build. `index.html` holds the words, `styl
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
 Planet X is not made or endorsed by Wizards of the Coast.
+Plutonia's planet is based on a photo of Pluto by NASA/JHUAPL/SwRI.
