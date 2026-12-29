@@ -66,6 +66,7 @@ nav a:hover{color:var(--gold)}
 .europa{--accent:#a9d8ff;background:#1b1347e6}
 .neptune{--accent:#a6d6ff;background:#071a3ce6}
 .tempest{--accent:#ecd293;background:#0d0b09ee}
+.pluto{--accent:#efc3aa;background:#21131be6}
 .px{--accent:#ff9d92;background:#33070fe6}
 .big{width:min(100%,440px);height:auto;justify-self:center}
 .buttons{display:flex;flex-wrap:wrap;gap:12px}
@@ -77,14 +78,14 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.sol .shots,.mercury .shots,.jup .shots,.terra .shots,.luna .shots,.pallas .shots,.europa .shots,.neptune .shots,.tempest .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol .shots,.mercury .shots,.jup .shots,.terra .shots,.luna .shots,.pallas .shots,.europa .shots,.neptune .shots,.tempest .shots,.pluto .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
 .jup .shots img{border-color:#f2bf9455}
 .terra .shots img{border-color:#9cc4ff50}
 .luna .shots img{border-color:#c3d2f255}
 .luna .shots figure{align-content:start}
-.jup h3,.terra h3,.luna h3,.pallas h3,.europa h3,.px h3{color:var(--accent)}
+.jup h3,.terra h3,.luna h3,.pallas h3,.europa h3,.pluto h3,.px h3{color:var(--accent)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}
@@ -105,6 +106,7 @@ nav a:hover{color:var(--gold)}
 .europa .shots figure:not(.full) img{aspect-ratio:1.6;object-fit:cover}
 .europa .shots figure.whole img{object-fit:contain;background:#05060d}
 .app>.credit{display:block;margin-top:32px;max-width:none}
+.pluto .shots img{border-color:#efc3aa50}
 .px .shots img{border-color:#ff9d9255}
 .px .shots .tall img{aspect-ratio:1.44;object-fit:cover;object-position:top}
 .app>.roll{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:56px}
@@ -125,8 +127,8 @@ figcaption{font-size:17px;font-style:italic;padding:4px 16px;border-radius:18px;
 footer{background:#04050bf0;padding-block:40px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px}
 
-@media(max-width:1020px){
-  nav{gap:16px;overflow-x:auto;scrollbar-width:none}
+@media(max-width:1120px){
+  nav{gap:15px;overflow-x:auto;scrollbar-width:none}
 }
 @media(max-width:820px){
   .app>.wrap,.app>.three,.app>.shots{grid-template-columns:minmax(0,1fr)}

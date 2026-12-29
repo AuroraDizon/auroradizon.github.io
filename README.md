@@ -17,6 +17,8 @@ It's the front door to the apps made by Solless.
 
 **New: [Neptune](https://github.com/AuroraDizon/Neptune)**, a calm place to write a novel, and **[Tempest](https://github.com/AuroraDizon/Tempest)**, a PDF notebook for your pen.
 
+**New: [Plutonia](https://github.com/AuroraDizon/Plutonia)**, a home for series bibles: your characters, places and everything they carry.
+
 ## About this page's files
 
 It's a plain web page with nothing to build. `index.html` holds the words, `style.css` the colors and layout,
@@ -24,4 +26,4 @@ It's a plain web page with nothing to build. `index.html` holds the words, `styl
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
 Planet X is not made or endorsed by Wizards of the Coast.
-Plutonia's planet is based on a photo of Pluto by NASA/JHUAPL/SwRI.
+Plutonia's pictures are based on a photo of Pluto by NASA/JHUAPL/SwRI.
