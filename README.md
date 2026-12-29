@@ -19,6 +19,8 @@ It's the front door to the apps made by Solless.
 
 **New: [Plutonia](https://github.com/AuroraDizon/Plutonia)**, a home for series bibles: your characters, places and everything they carry.
 
+**New: [Mars](https://github.com/AuroraDizon/Mars)**, a map maker for lands, seas and stars.
+
 ## About this page's files
 
 It's a plain web page with nothing to build. `index.html` holds the words, `style.css` the colors and layout,
@@ -26,4 +28,4 @@ It's a plain web page with nothing to build. `index.html` holds the words, `styl
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
 Planet X is not made or endorsed by Wizards of the Coast.
-Plutonia's pictures are based on a photo of Pluto by NASA/JHUAPL/SwRI.
+Plutonia's pictures are based on a photo of Pluto by NASA/JHUAPL/SwRI. Mars is drawn from maps by NASA and the USGS.
