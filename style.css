@@ -62,6 +62,7 @@ nav a:hover{color:var(--gold)}
 .jup{--accent:#f2bf94;background:#2b1812e6}
 .terra{--accent:#9cc4ff;background:#071a33e6}
 .luna{--accent:#c3d2f2;background:#0e1730e6}
+.venus{--accent:#cba6ff;background:#1c1030e8}
 .mars{--accent:#f0b3b0;background:#1f0c12e6}
 .pallas{--accent:#a9cdf6;background:#0b2036e6}
 .europa{--accent:#a9d8ff;background:#1b1347e6}
@@ -79,14 +80,14 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.sol .shots,.mercury .shots,.jup .shots,.terra .shots,.luna .shots,.mars .shots,.pallas .shots,.europa .shots,.neptune .shots,.tempest .shots,.pluto .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol .shots,.mercury .shots,.jup .shots,.terra .shots,.luna .shots,.venus .shots,.mars .shots,.pallas .shots,.europa .shots,.neptune .shots,.tempest .shots,.pluto .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
 .jup .shots img{border-color:#f2bf9455}
 .terra .shots img{border-color:#9cc4ff50}
 .luna .shots img{border-color:#c3d2f255}
 .luna .shots figure{align-content:start}
-.jup h3,.terra h3,.luna h3,.mars h3,.pallas h3,.europa h3,.pluto h3,.px h3{color:var(--accent)}
+.jup h3,.terra h3,.luna h3,.venus h3,.mars h3,.pallas h3,.europa h3,.pluto h3,.px h3{color:var(--accent)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}
@@ -101,6 +102,7 @@ nav a:hover{color:var(--gold)}
 .neptune .shots img{border-color:#a6d6ff50}
 .tempest .shots img{border-color:#ecd29350}
 .app>.shots.one{margin-top:32px}
+.venus .shots img{border-color:#bb9cf055}
 .mars .shots img{border-color:#f0b3b050}
 .pallas .shots img{border-color:#a9cdf650}
 .europa .shots img{border-color:#a9d8ff50}

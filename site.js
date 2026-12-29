@@ -5,20 +5,20 @@ const $ = s => document.querySelector(s);
    with the old file for a while. */
 
 /* The solar system. Sizes are half the width and height of each orbit. The planets share one
-   speed and stay an eighth of a turn apart, so they never bump into each other. Luna goes round Terra Nova,
+   speed and stay a ninth of a turn apart, so they never bump into each other. Luna goes round Terra Nova,
    Europa round Jupitoria, and Tempest round Neptune (data-round in index.html). */
 {
   const box = $("#system"), orbits = [...document.querySelectorAll(".orbit:not(.moon)")], planets = [...document.querySelectorAll(".planet:not(.moon)")];
   const paths = [...document.querySelectorAll(".orbit.moon")];
   const moons = [...document.querySelectorAll(".planet.moon")].map((el, i) => ({el, path: paths[i], home: planets.findIndex(p => p.getAttribute("href") === el.dataset.round)}));
-  const start = [2.785, 5.141, 3.57, 4.356, 0.429, 2, 5.927, 1.214];
+  const start = [2.785, 5.578, 2.087, 4.879, 1.389, 4.181, 0.691, 3.483, 6.276];
   let W, H, size, near, turn = 0, last = 0, held = false;
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.153, .2, .245, .297, .346, .381, .415, .449].map(f => f * W) : [.222, .254, .285, .319, .347, .369, .391, .413].map(f => f * W);
-    const ry = wide ? [.247, .276, .303, .334, .364, .389, .413, .437].map(f => f * H) : [.234, .266, .296, .331, .363, .387, .411, .435].map(f => f * H);
-    const px = wide ? [48, 62, 62, 46, 84, 72, 44, 46] : [32, 38, 40, 30, 46, 42, 30, 32];
+    const rx = wide ? [.146, .186, .225, .264, .31, .353, .386, .418, .45].map(f => f * W) : [.216, .244, .271, .298, .327, .351, .372, .393, .414].map(f => f * W);
+    const ry = wide ? [.238, .264, .289, .314, .342, .369, .392, .415, .438].map(f => f * H) : [.226, .254, .281, .308, .339, .367, .39, .413, .436].map(f => f * H);
+    const px = wide ? [46, 58, 60, 60, 46, 82, 70, 44, 46] : [31, 34, 36, 37, 30, 44, 40, 29, 31];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));
@@ -37,10 +37,10 @@ const $ = s => document.querySelector(s);
     p.style.setProperty("--dx", Math.max(-room, Math.min(room, x)) - x + "px");
     p.style.transform = `translate(${x}px,${top}px)`;
   }
-  /* The asteroid belt (belt.js) follows the fourth orbit, with Pallas in it. */
+  /* The asteroid belt (belt.js) follows the fifth orbit, with Pallas in it. */
   const belt = makeBelt($("#belt"), "img/belt-rocks.webp", place);
   function fitBelt(){
-    const [inside, own, outside] = size.slice(2, 5), wide = W > 700, k = wide ? .9 : .62;
+    const [inside, own, outside] = size.slice(3, 6), wide = W > 700, k = wide ? .9 : .62;
     const reach = s => Math.min(70 * k, .78 * Math.min(own[s] - inside[s], outside[s] - own[s]));
     belt.lay(W, H, own.rx, own.ry, reach("rx"), reach("ry"), k, wide ? 2 : 4.5);
   }
