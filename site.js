@@ -16,7 +16,7 @@ const $ = s => document.querySelector(s);
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.146, .186, .225, .264, .31, .353, .386, .418, .45].map(f => f * W) : [.216, .244, .271, .298, .327, .351, .372, .393, .414].map(f => f * W);
+    const rx = wide ? [.146, .186, .225, .264, .31, .353, .386, .418, .45].map(f => f * W) : [.216, .243, .269, .295, .323, .345, .364, .382, .4].map(f => f * W);
     const ry = wide ? [.238, .264, .289, .314, .342, .369, .392, .415, .438].map(f => f * H) : [.226, .254, .281, .308, .339, .367, .39, .413, .436].map(f => f * H);
     const px = wide ? [46, 58, 60, 60, 46, 82, 70, 44, 46] : [31, 34, 36, 37, 30, 44, 40, 29, 31];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
