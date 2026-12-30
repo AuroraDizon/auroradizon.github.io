@@ -25,7 +25,10 @@ nav a:hover{color:var(--gold)}
 
 .hero{text-align:center;padding-block:clamp(12px,3vh,32px) 76px;overflow:clip}
 .hero p{margin:8px auto 0;color:var(--soft)}
-#system{position:relative;width:min(1200px,100%);height:clamp(460px,100vh - 180px,660px);margin:46px auto 0}
+.top{position:relative;z-index:8;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 22px;margin-top:16px;color:var(--soft)}
+.hero p span{display:inline-block}
+.coffee{gap:10px}
+#system{position:relative;width:min(1200px,100%);height:clamp(460px,100vh - 180px,660px);margin:14px auto 0}
 .orbit{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px solid #c9d0e045;border-radius:50%}
 .sun,.planet{position:absolute;left:50%;top:50%;text-decoration:none}
 .sun{width:clamp(78px,15vw,152px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
