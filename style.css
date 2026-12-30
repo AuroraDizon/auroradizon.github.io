@@ -25,7 +25,7 @@ nav a:hover{color:var(--gold)}
 
 .hero{text-align:center;padding-block:clamp(12px,3vh,32px) 76px;overflow:clip}
 .hero p{margin:8px auto 0;color:var(--soft)}
-.hero .by{display:none}
+.hero .studio{font:clamp(23px,2.6vw,29px)/1.2 Fell,Georgia,serif;color:var(--gold)}
 .top{position:relative;z-index:8;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 22px;margin-top:16px;color:var(--soft)}
 .coffee{gap:10px}
 #system{position:relative;width:min(1200px,100%);height:clamp(460px,100vh - 180px,660px);margin:14px auto 0}
@@ -60,6 +60,7 @@ nav a:hover{color:var(--gold)}
 .text{position:relative;z-index:1;display:grid;gap:16px}
 .lead{font-size:clamp(23px,2.6vw,29px);line-height:1.25}
 .fine{font-size:16px;color:var(--soft)}
+.about{background:#080a16d9}
 .sol{background:#321a06eb}
 .mercury{--accent:#e6c7a2;background:#241f22e6}
 .jup{--accent:#f2bf94;background:#2b1812e6}
@@ -94,6 +95,7 @@ nav a:hover{color:var(--gold)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}
+.about>.sky{margin-top:0}
 .app>.live{margin-top:32px}
 .luna .shots:not(.live) figure:not(.full) img:not(.works){aspect-ratio:1.571;object-fit:cover;object-position:top}
 .luna .shots:not(.live) figure.whole img:not(.works){object-fit:contain;object-position:center;background:#08070f}
@@ -145,7 +147,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 4
   header{padding:0 16px}.wrap{width:calc(100% - 32px)}
   nav{gap:16px;flex:1;overflow-x:auto;white-space:nowrap;scrollbar-width:none;font-size:16px}
   nav a{flex:none}
-  .brand{display:none}.hero .by{display:block}
+  .brand{display:none}
   .planet b{font-size:18px}.planet.moon b{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}

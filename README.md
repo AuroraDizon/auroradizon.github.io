@@ -1,8 +1,8 @@
-# Our solar system of apps
+# Nox Requiem
 
 **Visit the website: https://auroradizon.github.io**
 
-It's the front door to the apps made by Nox Requiem.
+Nox Requiem is a small app studio, and this is the front door to its solar system of apps.
 
 | [<img src="img/sol-light.webp" width="150" alt="Sol Light logo">](https://github.com/AuroraDizon/SolLight) | [<img src="img/mercury.webp" width="150" alt="Mercury logo">](https://github.com/AuroraDizon/Mercury) | [<img src="img/luna.webp" width="150" alt="Luna logo">](https://github.com/AuroraDizon/Luna) | [<img src="img/planet-x.webp" width="150" alt="Planet X logo">](https://github.com/AuroraDizon/planetx) |
 |:---:|:---:|:---:|:---:|
